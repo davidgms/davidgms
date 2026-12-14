@@ -78,7 +78,9 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| **[GeeBeeAyy](https://github.com/davidgms/GeeBeeAyy)** | Game Boy Advance emulator with a pixel bee theme. Rust core, Android front-end. | `Rust` `Kotlin` `Android` |
+| **[SweetScreen](https://github.com/davidgms/SweetScreen)** | Windows tray app that manages every screen on the PC. Keeps per-monitor resolution, refresh rate and scale, picks the main screen, makes the sound follow it, and knows when an LG TV switches away from the PC input. | `C#` `WinForms` `Windows` |
+| **[better-tv](https://github.com/davidgms/better-tv)** | Fast, dark, ad-free home screen that replaces LG's own on webOS TVs. Your apps, photos, films and games, no root needed. | `JavaScript` `webOS` `CSS` |
+| **[GeeBeeAyy](https://github.com/davidgms/gbee-emulator)** | Game Boy Advance emulator with a pixel bee theme. Rust core, Android front-end. | `Rust` `Kotlin` `Android` |
 | **[gendex](https://github.com/davidgms/gendex)** · [live demo](https://gendex.onrender.com) | Pokédex that browses Pokémon by game generation, on the PokéAPI. | `Vue 3` `Nuxt 3` `TypeScript` |
 | **[Node microservices](https://github.com/davidgms?tab=repositories&q=node-)** | Five REST services built for the freeCodeCamp Back End Development and APIs certification: URL shortener, exercise tracker, file metadata, header parser, timestamp. | `Node.js` `Express` |
 
@@ -88,7 +90,7 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=davidgms&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF7A1F&icon_color=FF7A1F&text_color=D6C7BA&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=davidgms&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF7A1F&icon_color=FF7A1F&text_color=D6C7BA&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidgms&layout=compact&hide_border=true&bg_color=00000000&title_color=FF7A1F&text_color=D6C7BA&langs_count=8" alt="Top languages" />
 
 </div>
@@ -99,7 +101,7 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 <div align="center">
 
-### Open to full-stack and back-end roles &mdash; remote or Curitiba
+### Front-end focused, but open to full-stack and back-end roles &mdash; remote or Curitiba
 
 [![Let's talk](https://img.shields.io/badge/Let's_talk-FF7A1F?style=for-the-badge&logo=linkedin&logoColor=16110D)](https://www.linkedin.com/in/davidgomesdecarvalho/)
 

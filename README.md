@@ -14,25 +14,32 @@
 
 ## About
 
-Seven years building and modernizing web platforms, from legacy PHP monoliths to decoupled Vue and React front-ends talking to REST APIs.
+Front-end developer with 7+ years in production, moving into full-stack. Curitiba, Brazil. Advanced English.
 
-Currently at **CCONET**, working across React 19, Node.js and Laravel on a public safety SaaS used by municipal guard, civil defense and traffic departments in several Brazilian cities. Incident lifecycle from dispatch to closure, patrol operations, fleet, armory, live camera monitoring.
-
-Outside work I am writing a **Game Boy Advance emulator in Rust**, which is the most fun I have had being bad at something in years.
-
-I also run agentic AI in my daily workflow: multi-agent orchestration with Claude Code and OpenCode, MCP servers wired into projects, and local models through Ollama. I care about token cost the way I care about bundle size.
+I use AI agents every day (Claude Code, OpenCode, MCP servers, local models on Ollama), and I care about token cost the way I care about bundle size.
 
 ---
 
-## What I have shipped
+## Experience
 
-| | |
-| :--- | :--- |
-| **+60** | points gained on Google Lighthouse performance, on a live production template |
-| **-5s** | average homepage load time removed, by killing duplicated JS and fixing component rendering |
-| **2** | full technology migrations delivered: Symfony/Twig to Laravel/Blade, then to Vue 3 + Nuxt on REST APIs |
-| **16** | simultaneous HLS camera feeds in one dashboard, behind a priority fetch queue that ended the race conditions |
-| **20+** | CRUD modules shipped across one multi-city public safety platform |
+**CCONET** · Front-end Developer · Aug 2025 - now
+
+Public safety software for municipal guards, police, civil defense and firefighters in several Brazilian cities.
+- Only front-end developer. Leading the redesign of a 20-year-old system and building its successor, the CCONET Hub, in React 19 and TypeScript.
+- Open-incidents page from ~20 s to 5-10 s. Heavy dashboard from ~1 min to ~10 s. Dispatch flow from 15 tabs to 8.
+- CI pipeline from 14 to 7 minutes on GitHub Actions, plus an AI code review step for pull requests.
+- Storybook design system with 20+ components, built with the designer.
+- 16-camera live monitoring dashboard (HLS) for a client.
+- Acted as informal project manager on a public bid delivery, and mentored a front-end intern.
+
+**DealerSpace** (formerly DealerSites) · Front-end Intern to Mid-level · Jun 2019 - Feb 2025
+
+High-performance websites for car dealerships.
+- Homepage load time down 5 s on average, Lighthouse performance up to +60 points.
+- Two migrations: Symfony/Twig to Laravel/Blade, then Blade to Vue 3 + Nuxt 3 on REST APIs.
+- Full-stack work with Laravel, PHP, MySQL, Docker and Google Cloud.
+
+**Ecomp** (UFPR junior company) · Business Advisor, Product Owner, Scrum Master · Apr 2018 - Apr 2020
 
 ---
 
@@ -78,9 +85,9 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| **[BarberShop](https://barbershop-app-react.vercel.app)** · [code](https://github.com/davidgms/barbershop-app-react) | Barbershop booking system. Clients book and manage appointments, admins run the agenda, pricing and dashboard. Blocks double booking. | `React` `TypeScript` `Tailwind` `Supabase` |
-| **[Roots Soap](https://roots-soap.vercel.app)** · [code](https://github.com/davidgms/roots-soap) | Landing page for a fictional natural men's soap brand, with cinematic visuals and motion. | `React 19` `Vite` `Tailwind 4` `Framer Motion` |
-| **[gendex](https://gendex.onrender.com)** · [code](https://github.com/davidgms/gendex) | Pokédex that browses Pokémon by game generation, on the PokéAPI. First load can take a few seconds while the server wakes up. | `Vue 3` `Nuxt 3` `TypeScript` |
+| **[BarberShop](https://barbershop-app-react.vercel.app)** | Booking app for a barbershop: services, prices and schedule. | `React` `TypeScript` `Supabase` |
+| **[Roots Soap](https://roots-soap.vercel.app)** | Landing page for a fictional natural soap brand, with AI-generated images and video. | `React 19` `Tailwind 4` `Framer Motion` |
+| **[gendex](https://gendex.onrender.com)** · [code](https://github.com/davidgms/gendex) | Pokédex by game generation, on the PokéAPI. First load can be slow. | `Vue 3` `Nuxt 3` `TypeScript` |
 
 ---
 
@@ -88,10 +95,17 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| **[SweetScreen](https://github.com/davidgms/SweetScreen)** | Windows tray app that manages every screen on the PC. Keeps per-monitor resolution, refresh rate and scale, picks the main screen, makes the sound follow it, and knows when an LG TV switches away from the PC input. | `C#` `WinForms` `Windows` |
-| **[better-tv](https://github.com/davidgms/better-tv)** | Fast, dark, ad-free home screen that replaces LG's own on webOS TVs. Your apps, photos, films and games, no root needed. | `JavaScript` `webOS` `CSS` |
-| **[GeeBeeAyy](https://github.com/davidgms/gbee-emulator)** | Game Boy Advance emulator with a pixel bee theme. Rust core, Android front-end. | `Rust` `Kotlin` `Android` |
-| **[Node microservices](https://github.com/davidgms?tab=repositories&q=node-)** | Five REST services built for the freeCodeCamp Back End Development and APIs certification: URL shortener, exercise tracker, file metadata, header parser, timestamp. | `Node.js` `Express` |
+| **[SweetScreen](https://github.com/davidgms/SweetScreen)** | Windows tray app that keeps each monitor and TV on the right resolution, scale and sound. | `C#` `WinForms` |
+| **[better-tv](https://github.com/davidgms/better-tv)** | Fast, ad-free home screen for LG webOS TVs. | `JavaScript` `webOS` |
+| **[GeeBeeAyy](https://github.com/davidgms/gbee-emulator)** | Game Boy Advance emulator for Android. | `Rust` `Kotlin` |
+| **[carvalhaum-mods](https://github.com/davidgms/carvalhaum-mods)** | My plugin marketplace for Claude Code. | `TypeScript` |
+| **[Node microservices](https://github.com/davidgms?tab=repositories&q=node-)** | Five REST APIs from the freeCodeCamp Back End certification. | `Node.js` `Express` |
+
+---
+
+## Certificates
+
+Scrum Foundation (CertiProf) · Vue Mastery Beginner path · freeCodeCamp Back End and APIs · Docker (Udemy) · Laravel from Scratch (Laracasts) · React Immersion (Alura) · Postman Academy
 
 ---
 
@@ -110,7 +124,7 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 <div align="center">
 
-### Front-end focused, but open to full-stack and back-end roles &mdash; remote or Curitiba
+### Front-end focused, but open to full-stack and back-end roles, remote or Curitiba
 
 [![Let's talk](https://img.shields.io/badge/Let's_talk-FF7A1F?style=for-the-badge&logo=linkedin&logoColor=16110D)](https://www.linkedin.com/in/davidgomesdecarvalho/)
 

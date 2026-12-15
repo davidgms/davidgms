@@ -14,32 +14,15 @@
 
 ## About
 
-Front-end developer with 7+ years in production, moving into full-stack. Curitiba, Brazil. Advanced English.
+I'm David, a front-end developer from Curitiba, Brazil, shipping to production for 7+ years.
 
-I use AI agents every day (Claude Code, OpenCode, MCP servers, local models on Ollama), and I care about token cost the way I care about bundle size.
+Right now I'm the only front-end developer at **CCONET**, giving a 20-year-old public safety system a new face. Guards, police and civil defense use it every day, so I go after the clicks, the tabs and the waiting: pages that took a minute now load in about 10 seconds. I'm also building its next generation, the CCONET Hub, and I set up the AI code review that checks our pull requests.
 
----
+Before that I spent almost 6 years at **DealerSpace**, from intern to mid-level, making car dealership sites faster. One migration to Vue and Nuxt took 5 seconds off the homepage and added up to 60 points on Lighthouse.
 
-## Experience
+At home I build things for my own problems: a new home screen for my LG TV, an app that stops Windows from mixing up my monitor and my TV, and a Game Boy Advance emulator in Rust, which is the most fun I have had being bad at something in years.
 
-**CCONET** · Front-end Developer · Aug 2025 - now
-
-Public safety software for municipal guards, police, civil defense and firefighters in several Brazilian cities.
-- Only front-end developer. Leading the redesign of a 20-year-old system and building its successor, the CCONET Hub, in React 19 and TypeScript.
-- Open-incidents page from ~20 s to 5-10 s. Heavy dashboard from ~1 min to ~10 s. Dispatch flow from 15 tabs to 8.
-- CI pipeline from 14 to 7 minutes on GitHub Actions, plus an AI code review step for pull requests.
-- Storybook design system with 20+ components, built with the designer.
-- 16-camera live monitoring dashboard (HLS) for a client.
-- Acted as informal project manager on a public bid delivery, and mentored a front-end intern.
-
-**DealerSpace** (formerly DealerSites) · Front-end Intern to Mid-level · Jun 2019 - Feb 2025
-
-High-performance websites for car dealerships.
-- Homepage load time down 5 s on average, Lighthouse performance up to +60 points.
-- Two migrations: Symfony/Twig to Laravel/Blade, then Blade to Vue 3 + Nuxt 3 on REST APIs.
-- Full-stack work with Laravel, PHP, MySQL, Docker and Google Cloud.
-
-**Ecomp** (UFPR junior company) · Business Advisor, Product Owner, Scrum Master · Apr 2018 - Apr 2020
+Calm, more of a listener than a talker. Off the keyboard: games, new food and friends.
 
 ---
 
@@ -100,12 +83,6 @@ High-performance websites for car dealerships.
 | **[GeeBeeAyy](https://github.com/davidgms/gbee-emulator)** | Game Boy Advance emulator for Android. | `Rust` `Kotlin` |
 | **[carvalhaum-mods](https://github.com/davidgms/carvalhaum-mods)** | My plugin marketplace for Claude Code. | `TypeScript` |
 | **[Node microservices](https://github.com/davidgms?tab=repositories&q=node-)** | Five REST APIs from the freeCodeCamp Back End certification. | `Node.js` `Express` |
-
----
-
-## Certificates
-
-Scrum Foundation (CertiProf) · Vue Mastery Beginner path · freeCodeCamp Back End and APIs · Docker (Udemy) · Laravel from Scratch (Laracasts) · React Immersion (Alura) · Postman Academy
 
 ---
 

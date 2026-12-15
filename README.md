@@ -80,6 +80,7 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 | :--- | :--- | :--- |
 | **[BarberShop](https://barbershop-app-react.vercel.app)** · [code](https://github.com/davidgms/barbershop-app-react) | Barbershop booking system. Clients book and manage appointments, admins run the agenda, pricing and dashboard. Blocks double booking. | `React` `TypeScript` `Tailwind` `Supabase` |
 | **[Roots Soap](https://roots-soap.vercel.app)** · [code](https://github.com/davidgms/roots-soap) | Landing page for a fictional natural men's soap brand, with cinematic visuals and motion. | `React 19` `Vite` `Tailwind 4` `Framer Motion` |
+| **[gendex](https://gendex.onrender.com)** · [code](https://github.com/davidgms/gendex) | Pokédex that browses Pokémon by game generation, on the PokéAPI. First load can take a few seconds while the server wakes up. | `Vue 3` `Nuxt 3` `TypeScript` |
 
 ---
 
@@ -90,7 +91,6 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 | **[SweetScreen](https://github.com/davidgms/SweetScreen)** | Windows tray app that manages every screen on the PC. Keeps per-monitor resolution, refresh rate and scale, picks the main screen, makes the sound follow it, and knows when an LG TV switches away from the PC input. | `C#` `WinForms` `Windows` |
 | **[better-tv](https://github.com/davidgms/better-tv)** | Fast, dark, ad-free home screen that replaces LG's own on webOS TVs. Your apps, photos, films and games, no root needed. | `JavaScript` `webOS` `CSS` |
 | **[GeeBeeAyy](https://github.com/davidgms/gbee-emulator)** | Game Boy Advance emulator with a pixel bee theme. Rust core, Android front-end. | `Rust` `Kotlin` `Android` |
-| **[gendex](https://github.com/davidgms/gendex)** · [live demo](https://gendex.onrender.com) | Pokédex that browses Pokémon by game generation, on the PokéAPI. | `Vue 3` `Nuxt 3` `TypeScript` |
 | **[Node microservices](https://github.com/davidgms?tab=repositories&q=node-)** | Five REST services built for the freeCodeCamp Back End Development and APIs certification: URL shortener, exercise tracker, file metadata, header parser, timestamp. | `Node.js` `Express` |
 
 ---

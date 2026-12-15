@@ -74,6 +74,15 @@ I also run agentic AI in my daily workflow: multi-agent orchestration with Claud
 
 ---
 
+## Live projects
+
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| **[BarberShop](https://barbershop-app-react.vercel.app)** · [code](https://github.com/davidgms/barbershop-app-react) | Barbershop booking system. Clients book and manage appointments, admins run the agenda, pricing and dashboard. Blocks double booking. | `React` `TypeScript` `Tailwind` `Supabase` |
+| **[Roots Soap](https://roots-soap.vercel.app)** · [code](https://github.com/davidgms/roots-soap) | Landing page for a fictional natural men's soap brand, with cinematic visuals and motion. | `React 19` `Vite` `Tailwind 4` `Framer Motion` |
+
+---
+
 ## Featured
 
 | Project | What it is | Built with |
